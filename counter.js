@@ -29,7 +29,10 @@ document.addEventListener("DOMContentLoaded" , function(){
 
     function decreaseCount()
     {
-        count--;
+        if(count > 0)
+        {
+            count--;
+        }
         updateCount();
     }
 
